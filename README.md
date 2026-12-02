@@ -190,13 +190,13 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 ```console
 suvesh@desktop:~/github$ gh release list --limit 8 --repo bytebldr
 
-01. 🚀  evo-download-manager v0.1.5EDM v0.1.5                            [latest]
-02. 🚀  evo-download-manager v0.1.4EDM v0.1.4                            [v0.1.4]
-03. 🚀  jobscrap v0.5           Multi-Platform Job Search Pipeline    [crawler]
-04. 🚀  Universal-Shared v0.2.4 Core Shared Library                   [pkg:core]
-05. 🚀  NetPulse v1.2           Real-Time Network Speed & Latency     [edge:v1.2]
-06. 🚀  NetPulse v1.1           Real-Time Network Speed & Latency     [edge:v1.2]
-07. 🚀  Settlr v0.0.9           Android Financial Settlement Engine   [app:v0.9]
-08. 🚀  UnitWise v0.0.8         Wi-Fi & Bluetooth Device Discovery    [iot:ble]
+01. 🚀  jobfinder v0.0.1        JobFinder v0.0.1                      [latest]
+02. 🚀  evo-download-manager v0.1.5EDM v0.1.5                            [v0.1.5]
+03. 🚀  evo-download-manager v0.1.4EDM v0.1.4                            [v0.1.4]
+04. 🚀  jobscrap v0.5           Multi-Platform Job Search Pipeline    [crawler]
+05. 🚀  Universal-Shared v0.2.4 Core Shared Library                   [pkg:core]
+06. 🚀  NetPulse v1.2           Real-Time Network Speed & Latency     [edge:v1.2]
+07. 🚀  NetPulse v1.1           Real-Time Network Speed & Latency     [edge:v1.2]
+08. 🚀  Settlr v0.0.9           Android Financial Settlement Engine   [app:v0.9]
 ```
 <!-- RECENT_RELEASES_END -->
