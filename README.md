@@ -190,8 +190,8 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 ```console
 suvesh@desktop:~/github$ gh release list --limit 8 --repo bytebldr
 
-01. 🚀  evo-download-manager v0.2.0EDM v0.2.0                            [latest]
-02. 🚀  evo-download-manager v0.1.7EDM v0.1.7                            [v0.1.7]
+01. 🚀  evo-download-manager v0.2.1EDM v0.2.1                            [latest]
+02. 🚀  evo-download-manager v0.2.0EDM v0.2.0                            [v0.2.0]
 03. 🚀  jobfinder v0.0.1        JobFinder v0.0.1                      [v0.0.1]
 04. 🚀  jobscrap v0.5           Multi-Platform Job Search Pipeline    [crawler]
 05. 🚀  Universal-Shared v0.2.4 Core Shared Library                   [pkg:core]
