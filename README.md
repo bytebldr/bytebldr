@@ -28,9 +28,10 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 
 <table width="100%">
   <tr>
+    <th colspan="2" align="left">CURRENT PROJECT</th>
+  </tr>
+  <tr>
     <td width="275" valign="middle">
-      <b>CURRENT PROJECT</b>
-      <br/><br/>
       <a href="https://github.com/bytebldr/EDM"><img src="https://img.shields.io/badge/EDM-Rust_·_Fast-CE422B?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="EDM" /></a>
     </td>
     <td valign="middle">
@@ -61,31 +62,27 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h4>Languages</h4>
-      <p>
-        <img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,dart,kotlin,solidity&theme=dark" alt="Languages" />
-      </p>
+    <th width="50%" align="left">Languages</th>
+    <th width="50%" align="left">Frontend &amp; APIs</th>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,dart,kotlin,solidity&theme=dark" alt="Languages" />
     </td>
-    <td width="50%" valign="top">
-      <h4>Frontend & APIs</h4>
-      <p>
-        <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,graphql,postman&theme=dark" alt="Frontend & APIs" />
-      </p>
+    <td width="50%" valign="middle">
+      <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,graphql,postman&theme=dark" alt="Frontend & APIs" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>Databases & Storage</h4>
-      <p>
-        <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,kafka&theme=dark" alt="Databases & Storage" />
-      </p>
+    <th width="50%" align="left">Databases &amp; Storage</th>
+    <th width="50%" align="left">Cloud &amp; Tools</th>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,kafka&theme=dark" alt="Databases & Storage" />
     </td>
-    <td width="50%" valign="top">
-      <h4>Cloud & Tools</h4>
-      <p>
-        <img src="https://skillicons.dev/icons?i=cloudflare,aws,docker,kubernetes,linux&theme=dark" alt="Cloud & Tools" />
-      </p>
+    <td width="50%" valign="middle">
+      <img src="https://skillicons.dev/icons?i=cloudflare,aws,docker,kubernetes,linux&theme=dark" alt="Cloud & Tools" />
     </td>
   </tr>
 </table>
@@ -96,51 +93,47 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h4>
-        <a href="https://github.com/bytebldr/NetPulse">
-          <img src="https://img.shields.io/badge/NetPulse-TypeScript_·_Web-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="NetPulse" />
-        </a>
-      </h4>
-      <p>A live internet speed and ping checker that tests your network latency in real time using Cloudflare edge servers.</p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=react,ts,cloudflare&theme=dark" height="28" alt="Tech" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>
-        <a href="https://github.com/bytebldr/UnitWise">
-          <img src="https://img.shields.io/badge/UnitWise-Dart_·_IoT-00ADD8?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="UnitWise" />
-        </a>
-      </h4>
-      <p>A smart home dashboard that automatically finds nearby Wi-Fi and Bluetooth devices, tracks power usage, and sends wireless updates.</p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=dart,flutter&theme=dark" height="28" alt="Tech" />
-      </p>
-    </td>
+    <th width="50%" align="left">
+      <a href="https://github.com/bytebldr/NetPulse">
+        <img src="https://img.shields.io/badge/NetPulse-TypeScript_·_Web-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="NetPulse" />
+      </a>
+    </th>
+    <th width="50%" align="left">
+      <a href="https://github.com/bytebldr/UnitWise">
+        <img src="https://img.shields.io/badge/UnitWise-Dart_·_IoT-00ADD8?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="UnitWise" />
+      </a>
+    </th>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>
-        <a href="https://github.com/bytebldr/Universal-Shared">
-          <img src="https://img.shields.io/badge/Universal--Shared-JavaScript_·_Sync-eab308?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="Universal-Shared" />
-        </a>
-      </h4>
-      <p>A private local clipboard sync tool that lets you seamlessly share text, links, and files across all your devices on the same Wi-Fi.</p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=js,nodejs&theme=dark" height="28" alt="Tech" />
-      </p>
+      <p>A live internet speed and ping checker that tests your network latency in real time using Cloudflare edge servers.</p>
+      <img src="https://skillicons.dev/icons?i=react,ts,cloudflare&theme=dark" height="28" alt="Tech" />
     </td>
     <td width="50%" valign="top">
-      <h4>
-        <a href="https://github.com/bytebldr/BlockVerify">
-          <img src="https://img.shields.io/badge/BlockVerify-Smart_Contracts-14b8a6?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="BlockVerify" />
-        </a>
-      </h4>
+      <p>A smart home dashboard that automatically finds nearby Wi-Fi and Bluetooth devices, tracks power usage, and sends wireless updates.</p>
+      <img src="https://skillicons.dev/icons?i=dart,flutter&theme=dark" height="28" alt="Tech" />
+    </td>
+  </tr>
+  <tr>
+    <th width="50%" align="left">
+      <a href="https://github.com/bytebldr/Universal-Shared">
+        <img src="https://img.shields.io/badge/Universal--Shared-JavaScript_·_Sync-eab308?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="Universal-Shared" />
+      </a>
+    </th>
+    <th width="50%" align="left">
+      <a href="https://github.com/bytebldr/BlockVerify">
+        <img src="https://img.shields.io/badge/BlockVerify-Smart_Contracts-14b8a6?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="BlockVerify" />
+      </a>
+    </th>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>A private local clipboard sync tool that lets you seamlessly share text, links, and files across all your devices on the same Wi-Fi.</p>
+      <img src="https://skillicons.dev/icons?i=js,nodejs&theme=dark" height="28" alt="Tech" />
+    </td>
+    <td width="50%" valign="top">
       <p>An anti-fake product checker that uses NFC and QR tags with smart contracts so buyers can verify real items in seconds.</p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=solidity,js&theme=dark" height="28" alt="Tech" />
-      </p>
+      <img src="https://skillicons.dev/icons?i=solidity,js&theme=dark" height="28" alt="Tech" />
     </td>
   </tr>
 </table>
