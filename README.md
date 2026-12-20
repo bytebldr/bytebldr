@@ -15,7 +15,7 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
       <a href="https://github.com/bytebldr/EDM"><img src="https://img.shields.io/badge/EDM-Rust_·_Fast-CE422B?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="EDM" /></a>
     </td>
     <td valign="middle">
-      High-speed, open-source download accelerator, BitTorrent client, and media grabber built with Rust and Tauri v2, featuring up to 64 adaptive streams and SQLite WAL crash-resilient resume.
+      Rust &amp; Tauri v2 download accelerator, BitTorrent client, and media grabber with up to 64 adaptive streams and SQLite WAL crash-safe resume.
     </td>
   </tr>
   <tr>
