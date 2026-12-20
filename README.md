@@ -1,10 +1,27 @@
-<img src="./hero-banner.svg" alt="Suvesh — Full Stack Developer & Systems Builder" width="100%" />
+<table width="100%">
+  <tr>
+    <th align="left">Suvesh</th>
+    <th align="left">Focus</th>
+    <th align="left">Stack</th>
+    <th align="left">Craft</th>
+  </tr>
+  <tr>
+    <td valign="middle">
+      <b>Full Stack Developer &amp; Systems Builder</b>
+      <br />
+      Fast Web Apps &middot; Cloud Services &middot; Backend APIs &middot; Clean Code
+    </td>
+    <td valign="middle">Cloud &amp; Web Apps</td>
+    <td valign="middle">Go &middot; Rust &middot; TypeScript &middot; Python</td>
+    <td valign="middle">Clean &amp; Tested</td>
+  </tr>
+</table>
 
 ---
 
 ### About Me
 
-I build fast web apps, cloud services, and developer tools. I love creating smooth user interfaces, reliable backend APIs, and lightweight programs that get the job done. I have **29+ open source projects** on GitHub — from smart home dashboards to web scrapers and download managers.
+I build fast web apps, cloud services, and developer tools. I love creating smooth user interfaces, reliable backend APIs, and lightweight programs that get the job done — from smart home dashboards to web scrapers and download managers.
 
 <table width="100%">
   <tr>
