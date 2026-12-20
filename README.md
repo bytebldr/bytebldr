@@ -1,19 +1,21 @@
 <table width="100%">
   <tr>
-    <th align="left">Suvesh</th>
-    <th align="left">Focus</th>
-    <th align="left">Stack</th>
-    <th align="left">Craft</th>
-  </tr>
-  <tr>
-    <td valign="middle">
+    <td width="60%" rowspan="3" valign="middle">
+      <h3>Suvesh</h3>
       <b>Full Stack Developer &amp; Systems Builder</b>
-      <br />
+      <br /><br />
       Fast Web Apps &middot; Cloud Services &middot; Backend APIs &middot; Clean Code
     </td>
-    <td valign="middle">Cloud &amp; Web Apps</td>
-    <td valign="middle">Go &middot; Rust &middot; TypeScript &middot; Python</td>
-    <td valign="middle">Clean &amp; Tested</td>
+    <th width="14%" align="left">FOCUS</th>
+    <td width="26%">Cloud &amp; Web Apps</td>
+  </tr>
+  <tr>
+    <th align="left">STACK</th>
+    <td>Go &middot; Rust &middot; TS &middot; Python</td>
+  </tr>
+  <tr>
+    <th align="left">CRAFT</th>
+    <td>Clean &amp; Tested</td>
   </tr>
 </table>
 
