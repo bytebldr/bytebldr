@@ -22,32 +22,32 @@
 
 ---
 
-### ⚡ About Me
+### About Me
 
 I build fast web apps, cloud services, and developer tools. I love creating smooth user interfaces, reliable backend APIs, and lightweight programs that get the job done. I have **29+ open source projects** on GitHub — from smart home dashboards to web scrapers and download managers.
 
 <table width="100%">
   <tr>
-    <td width="240" valign="top">
-      <sub>🔭 CURRENT PROJECT</sub>
+    <td width="275" valign="middle">
+      <b>CURRENT PROJECT</b>
       <br/><br/>
-      <a href="https://github.com/bytebldr/EDM"><img src="https://img.shields.io/badge/EDM-Rust_·_Fast-CE422B?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="EDM" /></a>
+      <a href="https://github.com/bytebldr/EDM"><img src="https://img.shields.io/badge/EDM-Rust_·_Fast-CE422B?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="EDM" /></a>
     </td>
     <td valign="middle">
-      A lightweight download manager with low memory usage and fast multi-threaded parallel downloads.
+      High-speed, open-source download accelerator, BitTorrent client, and media grabber built with Rust and Tauri v2, featuring up to 64 adaptive streams and SQLite WAL crash-resilient resume.
     </td>
   </tr>
   <tr>
-    <td width="240" valign="top">
-      <a href="https://github.com/bytebldr/jobscrap"><img src="https://img.shields.io/badge/jobscrap-Python_·_Fast-f59e0b?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="jobscrap" /></a>
+    <td width="275" valign="middle">
+      <a href="https://github.com/bytebldr/jobscrap"><img src="https://img.shields.io/badge/jobscrap-Python_·_Fast-f59e0b?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="jobscrap" /></a>
     </td>
     <td valign="middle">
       Autonomous direct-to-company ATS job extraction engine querying 3,817+ corporate career portals via Python, FastAPI, and SQLite FTS5.
     </td>
   </tr>
   <tr>
-    <td width="240" valign="top">
-      <a href="https://github.com/bytebldr/jobfinder"><img src="https://img.shields.io/badge/jobfinder-React_·_TypeScript-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="jobfinder" /></a>
+    <td width="275" valign="middle">
+      <a href="https://github.com/bytebldr/jobfinder"><img src="https://img.shields.io/badge/jobfinder-React_·_TypeScript-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="jobfinder" /></a>
     </td>
     <td valign="middle">
       Local-first career workspace and ATS resume studio powered by JobScrap, with direct company search, application Kanban tracker, and live LaTeX editor.
@@ -57,7 +57,7 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 
 ---
 
-### 🛠️ Tech & Tools
+### Tech & Tools
 
 <table width="100%">
   <tr>
@@ -92,14 +92,14 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 
 ---
 
-### 🚀 Projects
+### Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h4>
         <a href="https://github.com/bytebldr/NetPulse">
-          <img src="https://img.shields.io/badge/NetPulse-TypeScript_·_Web-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="NetPulse" />
+          <img src="https://img.shields.io/badge/NetPulse-TypeScript_·_Web-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="NetPulse" />
         </a>
       </h4>
       <p>A live internet speed and ping checker that tests your network latency in real time using Cloudflare edge servers.</p>
@@ -110,7 +110,7 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
     <td width="50%" valign="top">
       <h4>
         <a href="https://github.com/bytebldr/UnitWise">
-          <img src="https://img.shields.io/badge/UnitWise-Dart_·_IoT-00ADD8?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="UnitWise" />
+          <img src="https://img.shields.io/badge/UnitWise-Dart_·_IoT-00ADD8?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="UnitWise" />
         </a>
       </h4>
       <p>A smart home dashboard that automatically finds nearby Wi-Fi and Bluetooth devices, tracks power usage, and sends wireless updates.</p>
@@ -123,7 +123,7 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
     <td width="50%" valign="top">
       <h4>
         <a href="https://github.com/bytebldr/Universal-Shared">
-          <img src="https://img.shields.io/badge/Universal--Shared-JavaScript_·_Sync-eab308?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="Universal-Shared" />
+          <img src="https://img.shields.io/badge/Universal--Shared-JavaScript_·_Sync-eab308?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="Universal-Shared" />
         </a>
       </h4>
       <p>A private local clipboard sync tool that lets you seamlessly share text, links, and files across all your devices on the same Wi-Fi.</p>
@@ -134,7 +134,7 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
     <td width="50%" valign="top">
       <h4>
         <a href="https://github.com/bytebldr/BlockVerify">
-          <img src="https://img.shields.io/badge/BlockVerify-Smart_Contracts-14b8a6?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="BlockVerify" />
+          <img src="https://img.shields.io/badge/BlockVerify-Smart_Contracts-14b8a6?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" height="28" alt="BlockVerify" />
         </a>
       </h4>
       <p>An anti-fake product checker that uses NFC and QR tags with smart contracts so buyers can verify real items in seconds.</p>
@@ -147,36 +147,32 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 
 ---
 
-### 💡 How I Build
+### How I Build
 
 <table width="100%">
   <tr>
-    <td width="25%" align="left">
-      <b>🔒 Safe & Secure</b>
-      <br/>
-      <sub>Always validate data and sanitize inputs so user information stays secure.</sub>
+    <td width="25%" align="left" valign="top">
+      <b>Safe & Secure</b>
+      <p>Always validate data and sanitize inputs so user information stays secure.</p>
     </td>
-    <td width="25%" align="left">
-      <b>⚡ Fast & Light</b>
-      <br/>
-      <sub>Optimize server responses and avoid heavy packages so apps load fast.</sub>
+    <td width="25%" align="left" valign="top">
+      <b>Fast & Light</b>
+      <p>Optimize server responses and avoid heavy packages so apps load fast.</p>
     </td>
-    <td width="25%" align="left">
-      <b>🔄 Smooth Multitasking</b>
-      <br/>
-      <sub>Use non-blocking async code so apps never freeze under heavy traffic.</sub>
+    <td width="25%" align="left" valign="top">
+      <b>Smooth Multitasking</b>
+      <p>Use non-blocking async code so apps never freeze under heavy traffic.</p>
     </td>
-    <td width="25%" align="left">
-      <b>📦 Easy to Ship</b>
-      <br/>
-      <sub>Use Docker and automated tests so new updates release smoothly with zero downtime.</sub>
+    <td width="25%" align="left" valign="top">
+      <b>Easy to Ship</b>
+      <p>Use Docker and automated tests so new updates release smoothly with zero downtime.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📋 Recent Releases
+### Recent Releases
 
 <!-- RECENT_RELEASES_START -->
 ```console
