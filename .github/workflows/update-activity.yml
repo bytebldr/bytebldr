@@ -2,20 +2,20 @@ name: Update Recent Releases and Activity
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [sync-profile]
   push:
     branches:
       - main
-    paths:
-      - '.github/workflows/update-activity.yml'
-      - 'scripts/update-releases.js'
 
 permissions:
   contents: write
 
 jobs:
   update-releases:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository

@@ -13,6 +13,8 @@ const TOKEN = process.env.GITHUB_TOKEN || '';
 
 const KNOWN_SUMMARIES = {
   'EDM': 'Edge Download Manager',
+  'evo-download-manager': 'Edge Download Manager',
+  'jobfinder': 'Local-First ATS Job Discovery',
   'Universal-Shared': 'Core Shared Library',
   'NetPulse': 'Real-Time Network Speed & Latency',
   'UnitWise': 'Wi-Fi & Bluetooth Device Discovery',
@@ -25,6 +27,8 @@ const KNOWN_SUMMARIES = {
 
 const KNOWN_TAGS = {
   'EDM': 'latest',
+  'evo-download-manager': 'desktop',
+  'jobfinder': 'app:v0.0.1',
   'Universal-Shared': 'pkg:core',
   'NetPulse': 'edge:v1.2',
   'UnitWise': 'iot:ble',
@@ -115,9 +119,12 @@ function formatReadmeTerminal(releases) {
   lines.push(`suvesh@desktop:~/github$ gh release list --limit 8 --repo ${USERNAME}`);
   lines.push('');
 
-  releases.slice(0, 8).forEach((r, idx) => {
+  const top8 = releases.slice(0, 8);
+  const titleWidth = Math.max(26, ...top8.map(r => `${r.repo} ${r.tag}`.length + 2));
+
+  top8.forEach((r, idx) => {
     const num = String(idx + 1).padStart(2, '0') + '.';
-    const title = `${r.repo} ${r.tag}`.padEnd(24, ' ');
+    const title = `${r.repo} ${r.tag}`.padEnd(titleWidth, ' ');
     const desc = (KNOWN_SUMMARIES[r.repo] || r.name).padEnd(38, ' ');
     const badgeText = idx === 0 ? '[latest]' : `[${KNOWN_TAGS[r.repo] || r.tag}]`;
     lines.push(`${num} 🚀  ${title}${desc}${badgeText}`);

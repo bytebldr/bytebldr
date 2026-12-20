@@ -37,6 +37,22 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
       A lightweight download manager with low memory usage and fast multi-threaded parallel downloads.
     </td>
   </tr>
+  <tr>
+    <td width="240" valign="top">
+      <a href="https://github.com/bytebldr/jobscrap"><img src="https://img.shields.io/badge/jobscrap-Python_·_Fast-f59e0b?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="jobscrap" /></a>
+    </td>
+    <td valign="middle">
+      Autonomous direct-to-company ATS job extraction engine querying 3,817+ corporate career portals via Python, FastAPI, and SQLite FTS5.
+    </td>
+  </tr>
+  <tr>
+    <td width="240" valign="top">
+      <a href="https://github.com/bytebldr/jobfinder"><img src="https://img.shields.io/badge/jobfinder-React_·_TypeScript-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="jobfinder" /></a>
+    </td>
+    <td valign="middle">
+      Local-first career workspace and ATS resume studio powered by JobScrap, with direct company search, application Kanban tracker, and live LaTeX editor.
+    </td>
+  </tr>
 </table>
 
 ---
@@ -82,17 +98,6 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
   <tr>
     <td width="50%" valign="top">
       <h4>
-        <a href="https://github.com/bytebldr/jobscrap">
-          <img src="https://img.shields.io/badge/jobscrap-Python_·_Fast-f59e0b?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="jobscrap" />
-        </a>
-      </h4>
-      <p>A fast job finder that collects and organizes job posts from LinkedIn, Indeed, Naukri, Glassdoor, and Internshala into one clean dashboard.</p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=py,fastapi&theme=dark" height="28" alt="Tech" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>
         <a href="https://github.com/bytebldr/NetPulse">
           <img src="https://img.shields.io/badge/NetPulse-TypeScript_·_Web-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="NetPulse" />
         </a>
@@ -102,8 +107,6 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
         <img src="https://skillicons.dev/icons?i=react,ts,cloudflare&theme=dark" height="28" alt="Tech" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>
         <a href="https://github.com/bytebldr/UnitWise">
@@ -115,6 +118,8 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
         <img src="https://skillicons.dev/icons?i=dart,flutter&theme=dark" height="28" alt="Tech" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>
         <a href="https://github.com/bytebldr/Universal-Shared">
@@ -126,8 +131,6 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
         <img src="https://skillicons.dev/icons?i=js,nodejs&theme=dark" height="28" alt="Tech" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>
         <a href="https://github.com/bytebldr/BlockVerify">
@@ -137,17 +140,6 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
       <p>An anti-fake product checker that uses NFC and QR tags with smart contracts so buyers can verify real items in seconds.</p>
       <p>
         <img src="https://skillicons.dev/icons?i=solidity,js&theme=dark" height="28" alt="Tech" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>
-        <a href="https://github.com/bytebldr/EDM">
-          <img src="https://img.shields.io/badge/EDM-Rust_·_Fast-CE422B?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="EDM" />
-        </a>
-      </h4>
-      <p>A lightweight download manager built with Rust & Tauri with parallel downloads, live speed tracking, and pause/resume support.</p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=rust,tauri&theme=dark" height="28" alt="Tech" />
       </p>
     </td>
   </tr>
@@ -190,13 +182,13 @@ I build fast web apps, cloud services, and developer tools. I love creating smoo
 ```console
 suvesh@desktop:~/github$ gh release list --limit 8 --repo bytebldr
 
-01. 🚀  evo-download-manager v0.2.1EDM v0.2.1                            [latest]
-02. 🚀  evo-download-manager v0.2.0EDM v0.2.0                            [v0.2.0]
-03. 🚀  jobfinder v0.0.1        JobFinder v0.0.1                      [v0.0.1]
-04. 🚀  jobscrap v0.5           Multi-Platform Job Search Pipeline    [crawler]
-05. 🚀  Universal-Shared v0.2.4 Core Shared Library                   [pkg:core]
-06. 🚀  NetPulse v1.2           Real-Time Network Speed & Latency     [edge:v1.2]
-07. 🚀  NetPulse v1.1           Real-Time Network Speed & Latency     [edge:v1.2]
-08. 🚀  Settlr v0.0.9           Android Financial Settlement Engine   [app:v0.9]
+01. 🚀  evo-download-manager v0.2.1  Edge Download Manager                 [latest]
+02. 🚀  evo-download-manager v0.2.0  Edge Download Manager                 [desktop]
+03. 🚀  jobfinder v0.0.1             Local-First ATS Job Discovery         [app:v0.0.1]
+04. 🚀  jobscrap v0.5                Multi-Platform Job Search Pipeline    [crawler]
+05. 🚀  Universal-Shared v0.2.4      Core Shared Library                   [pkg:core]
+06. 🚀  NetPulse v1.2                Real-Time Network Speed & Latency     [edge:v1.2]
+07. 🚀  NetPulse v1.1                Real-Time Network Speed & Latency     [edge:v1.2]
+08. 🚀  Settlr v0.0.9                Android Financial Settlement Engine   [app:v0.9]
 ```
 <!-- RECENT_RELEASES_END -->
