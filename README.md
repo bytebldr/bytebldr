@@ -1,4 +1,4 @@
-<img src="./hero-banner.svg" alt="Suvesh — Full Stack Developer & Systems Builder" width="100%" />
+<img src="./hero-banner.svg?v=2" alt="Suvesh — Full Stack Developer & Systems Builder" width="100%" />
 
 ---
 
