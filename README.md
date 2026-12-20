@@ -1,23 +1,4 @@
-<table width="100%">
-  <tr>
-    <td width="60%" rowspan="3" valign="middle">
-      <h3>Suvesh</h3>
-      <b>Full Stack Developer &amp; Systems Builder</b>
-      <br /><br />
-      Fast Web Apps &middot; Cloud Services &middot; Backend APIs &middot; Clean Code
-    </td>
-    <th width="14%" align="left">FOCUS</th>
-    <td width="26%">Cloud &amp; Web Apps</td>
-  </tr>
-  <tr>
-    <th align="left">STACK</th>
-    <td>Go &middot; Rust &middot; TS &middot; Python</td>
-  </tr>
-  <tr>
-    <th align="left">CRAFT</th>
-    <td>Clean &amp; Tested</td>
-  </tr>
-</table>
+<img src="./hero-banner.svg" alt="Suvesh — Full Stack Developer & Systems Builder" width="100%" />
 
 ---
 
